@@ -1,0 +1,11 @@
+step,column,issue,count,action
+1,"Jan-Feb, Mar-May, Jun-Sep, Oct-Dec + all caps headers","Inconsistent headers: capitals, hyphens (hard to use in formulas/SQL)",19,Renamed to lower_snake_case (e.g. Jan-Feb -> jan_feb)
+2,"jan ... dec, annual, 4 seasonal columns",Missing values typed as the text 'NA' (makes the whole column text in Excel/Sheets),134,Converted to true blanks; all 17 numeric columns converted to numbers
+3,subdivision,Spelling / outdated name 'Matathwada',115,Corrected to 'Marathwada'
+4,subdivision,Spelling / outdated name 'Orissa',115,Corrected to 'Odisha'
+5,subdivision,ALL-CAPS names,3886,Converted to Title Case
+6,year,Stored as text,4116,Converted to integer
+7,jan ... dec,"Rows with more than 6 of 12 months missing: Andaman & Nicobar Islands 1932, Andaman & Nicobar Islands 1942, Lakshadweep 1917, Lakshadweep 1946",4,Dropped: filling them would make most of the row invented
+8,jan ... dec,Month blank and cannot be derived,34,"Imputed with the median of that sub-division's same month (rainfall is seasonal, so a month-specific median is safer than a yearly average)"
+9,"jan_feb, mar_may, jun_sep, oct_dec, annual",Totals of rows with imputed months would no longer add up,22,Recalculated as the sum of months (rows are flagged in fixed_fields)
+10,"decade, monsoon_share_pct",Needed to answer the analysis questions,4112,Added: decade (e.g. 1950s) and share of annual rainfall that falls in Jun-Sep
