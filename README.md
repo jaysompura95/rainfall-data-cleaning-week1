@@ -18,6 +18,9 @@ Cleaning of the IMD sub-division monthly rainfall dataset (36 sub-divisions, 190
 
 Full list with row counts: `data/cleaning_log.csv`.
 
+## Cleaned Google Sheet
+https://docs.google.com/spreadsheets/d/14ZGFOPbOgfoB_-yykVgU2EC2HFheyjJsQ6md5fu2YaE/edit?usp=sharing
+
 ## Source
 - Kaggle: https://www.kaggle.com/datasets/rajanand/rainfall-in-india
 - data.gov.in: https://data.gov.in/resource/sub-divisional-monthly-rainfall-1901-2017
