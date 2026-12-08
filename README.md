@@ -135,6 +135,52 @@ The cleaning script stops with an error if any of its 9 checks fails, so a bad f
 
 ---
 
+## 👤 About me
+
+Hi, I'm **Jay Sompura**, a B.Sc. Data Science student at Uttaranchal University, Dehradun, aiming for a data analyst role. I like turning messy real-world data into something people can act on, and I document every step so the work can be checked and reproduced.
+
+| | |
+|---|---|
+| 🎓 **Education** | B.Sc. Data Science, Uttaranchal University (Semester 5) |
+| 💼 **Experience** | Data Analytics Winter Internship, Yuva Intern (Dec 2026) · Data Engineering internship, Springer Capital (ongoing) · Data Analyst programme, BeeSkilled (completed) |
+| 🧪 **Job simulations** | BCG X · Quantium · Deloitte Data Analytics (Forage) |
+| 🛠️ **Skills** | Python · Pandas · NumPy · SQL · Power BI · Excel · Tableau · Scikit-learn · basic ML/DL |
+| ✍️ **Also** | Runs **TrendPost India**, a monetised Blogger site on trending Indian news |
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=tableau&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Excel](https://img.shields.io/badge/-Excel-217346?logo=microsoftexcel&logoColor=white)
+
+### 🔗 Links
+
+| | |
+|---|---|
+| 🐙 **GitHub** | [github.com/jaysompura95](https://github.com/jaysompura95) |
+| 📊 **This project's Google Sheet** | [Open the cleaned data](https://docs.google.com/spreadsheets/d/14ZGFOPbOgfoB_-yykVgU2EC2HFheyjJsQ6md5fu2YaE/edit?usp=sharing) |
+| 📄 **This project's report** | [Word report](reports/Week1_Rainfall_Data_Cleaning_Report.docx) |
+
+### 🧰 More projects
+
+| Project | What it is |
+|---|---|
+| [f1-race-analytics](https://github.com/jaysompura95/f1-race-analytics) | Streamlit dashboard for Formula 1 race analytics |
+| [-F1-Telemetry-Analysis](https://github.com/jaysompura95/-F1-Telemetry-Analysis) | Formula 1 telemetry analysis |
+| [data-quality-framework](https://github.com/jaysompura95/data-quality-framework) | Data quality checks framework |
+| [Fitness-Data-Analyst-Capstone](https://github.com/jaysompura95/Fitness-Data-Analyst-Capstone) | Fitness data analyst capstone project |
+| [kirana-ledger-voice](https://github.com/jaysompura95/kirana-ledger-voice) | KiranaLedger Voice: voice-first udhar and stock tracking for kirana shops (Build for Bharat hackathon) |
+| [visual-task-factory](https://github.com/jaysompura95/visual-task-factory) | Visual Task Factory (Innodata AI Hackathon) |
+| [banknova-ai](https://github.com/jaysompura95/banknova-ai) | BankNova AI: digital wealth management (IDBI Innovate hackathon) |
+| [mandimind-ai](https://github.com/jaysompura95/mandimind-ai) | MandiMind AI |
+| [urban-air-assistant](https://github.com/jaysompura95/urban-air-assistant) | Urban air quality assistant |
+| [pulsecheck](https://github.com/jaysompura95/pulsecheck) · [day-wrapped](https://github.com/jaysompura95/day-wrapped) | Smaller side projects |
+
+---
+
 <div align="center">
 
 Built by **Jay Sompura** · B.Sc. Data Science, Uttaranchal University, Dehradun
