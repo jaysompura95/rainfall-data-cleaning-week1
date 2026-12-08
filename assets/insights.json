@@ -1,0 +1,159 @@
+{
+  "wettest_subdiv": [
+    "Arunachal Pradesh",
+    3435
+  ],
+  "driest_subdiv": [
+    "West Rajasthan",
+    293
+  ],
+  "top3": [
+    [
+      "Arunachal Pradesh",
+      3435
+    ],
+    [
+      "Coastal Karnataka",
+      3406
+    ],
+    [
+      "Konkan & Goa",
+      2978
+    ]
+  ],
+  "bottom3": [
+    [
+      "West Rajasthan",
+      293
+    ],
+    [
+      "Saurashtra & Kutch",
+      495
+    ],
+    [
+      "Haryana Delhi & Chandigarh",
+      530
+    ]
+  ],
+  "ratio": 11.7,
+  "allindia_monsoon_share": 75.2,
+  "share_top3": [
+    [
+      "Gujarat Region",
+      95.6
+    ],
+    [
+      "Konkan & Goa",
+      93.8
+    ],
+    [
+      "Saurashtra & Kutch",
+      93.6
+    ]
+  ],
+  "share_bottom3": [
+    [
+      "Tamil Nadu",
+      35.1
+    ],
+    [
+      "Jammu & Kashmir",
+      45.2
+    ],
+    [
+      "Rayalseema",
+      52.2
+    ]
+  ],
+  "wettest_year": [
+    1961,
+    1717
+  ],
+  "driest_year": [
+    1972,
+    1146
+  ],
+  "top5_wet_years": [
+    [
+      1961,
+      1717
+    ],
+    [
+      1917,
+      1681
+    ],
+    [
+      1933,
+      1667
+    ],
+    [
+      1959,
+      1648
+    ],
+    [
+      1990,
+      1614
+    ]
+  ],
+  "top5_dry_years": [
+    [
+      1972,
+      1146
+    ],
+    [
+      2002,
+      1149
+    ],
+    [
+      2009,
+      1185
+    ],
+    [
+      1905,
+      1186
+    ],
+    [
+      1965,
+      1189
+    ]
+  ],
+  "decades": {
+    "1900s": 1307,
+    "1910s": 1417,
+    "1920s": 1453,
+    "1930s": 1481,
+    "1940s": 1480,
+    "1950s": 1476,
+    "1960s": 1410,
+    "1970s": 1399,
+    "1980s": 1397,
+    "1990s": 1451,
+    "2000s": 1334,
+    "2010s": 1359
+  },
+  "trend_slope_mm_per_decade": -2.9,
+  "wettest_month_counts": {
+    "jul": 24,
+    "jun": 4,
+    "aug": 4,
+    "oct": 3,
+    "sep": 1
+  },
+  "winter_share_top3": [
+    [
+      "Jammu & Kashmir",
+      19.1
+    ],
+    [
+      "Himachal Pradesh",
+      13.9
+    ],
+    [
+      "Punjab",
+      8.8
+    ]
+  ],
+  "mean_annual_all": 1416,
+  "n_rows": 4112,
+  "n_subdiv": 36
+}
