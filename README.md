@@ -135,6 +135,28 @@ The cleaning script stops with an error if any of its 9 checks fails, so a bad f
 
 ---
 
+## 📈 Week 2: Statistical analysis & trend identification
+
+Same cleaned data, now tested statistically: descriptive stats, normality tests, Mann-Kendall/Theil-Sen trends, Welch t-tests and Mann-Whitney, correlations with confidence intervals, and dry/wet-year anomaly detection.
+
+| Finding | Result |
+|---|---|
+| National long-term trend | **None** (−2.5 mm/decade, Mann-Kendall p = 0.50); rainfall varies in multi-decade swings instead |
+| Early (1901-57) vs late (1958-2015) | 31 mm drier, **not significant** (p = 0.16) |
+| Jun-Sep vs annual total | r = **0.94** |
+| Mean rainfall vs variability (36 sub-divisions) | Spearman ρ = **−0.71**: dry regions are the least reliable |
+| Data-quality catch | Arunachal Pradesh drops ~37% in one year (1965): likely a measurement change, not climate |
+
+![Trend](week2/charts/fig3_national_trend.png)
+
+📄 [Week 2 report](reports/Week2_Rainfall_Statistical_Analysis_Report.docx) · 📊 [All raw outputs (14 sheets)](week2/week2_statistical_outputs.xlsx) · 🐍 [`scripts/week2_analysis.py`](scripts/week2_analysis.py)
+
+```bash
+python scripts/week2_analysis.py data/rainfall_cleaned.csv week2
+```
+
+---
+
 ## 👤 About me
 
 Hi, I'm **Jay Sompura**, a B.Sc. Data Science student at Uttaranchal University, Dehradun, aiming for a data analyst role. I like turning messy real-world data into something people can act on, and I document every step so the work can be checked and reproduced.
